@@ -1,5 +1,15 @@
 # 💫 About Me:
-🔭 Flutter, FastAPI, Angular, Azure, REST APIs, MSSQL<br><br>👯 Open Source, Flutter, Python, AI/ML, Full-Stack Development<br><br>🤝 MLOps, System Design, Cloud Deployment, Scalable Applications<br><br>🌱 Machine Learning, Azure AI, JavaScript, LLMs<br><br>💬 Flutter, FastAPI, Python, Angular, REST APIs<br><br>⚡ Fun fact:   Code 💻 + Continuous Learning 📚 = Me
+🔭 I'm currently working on Flutter • FastAPI • Angular • REST APIs • Azure • MSSQL
+
+👯 I'm looking to collaborate on Open Source • Flutter • Python • AI/ML • Full-Stack Projects
+
+🤝 I'm looking for help with MLOps • System Design • Scalable Architectures • AI Deployment
+
+🌱 I'm currently learning Machine Learning • Azure AI • JavaScript • LLMs • Advanced Backend Development
+
+💬 Ask me about Flutter • FastAPI • Python • Angular • REST APIs • Mobile & Web Development
+
+⚡ Fun fact: Coffee ☕ + Code 💻 + Continuous Learning 📚 = Me
 
 
 ## 🌐 Socials:
