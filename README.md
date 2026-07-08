@@ -9,7 +9,7 @@
 
 💬 Ask me about Flutter • FastAPI • Python • Angular • REST APIs • Mobile & Web Development
 
-⚡ Fun fact: Coffee ☕ + Code 💻 + Continuous Learning 📚 = Me
+⚡ Fun fact: Green Tea + Code 💻 + Continuous Learning 📚 = Me
 
 
 ## 🌐 Socials:
